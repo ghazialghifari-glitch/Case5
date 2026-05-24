@@ -2,8 +2,7 @@ def check_exam_status(exam_duration, accommodation_status, disconnect_duration, 
     if is_public_holiday:
         return "Canceled"
 
-
-
+    # Mengecek apakah siswa login melebihi batas waktu (30 menit)
     if login_time > 30:
         return "Rejected"
         
